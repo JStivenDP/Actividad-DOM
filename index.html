@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manejo del DOM - Ejercicios</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>Ejercicios de Manejo del DOM</h1>
+    
+    <div class="ejercicios-lista">
+        <button class="ejercicio" data-url="Ejercicio1/Ejercicio1.html">Ejercicio 1: Seleccionar Elementos</button>
+        <button class="ejercicio" data-url="Ejercicio2/Ejercicio2.html">Ejercicio 2: Modificar Elementos</button>
+        <button class="ejercicio" data-url="Ejercicio3/Ejercicio3.html">Ejercicio 3: Crear y Eliminar Elementos</button>
+        <button class="ejercicio" data-url="Ejercicio4/Ejercicio4.html">Ejercicio 4: Reemplazar Elementos</button>
+        <button class="ejercicio" data-url="Ejercicio5/Ejercicio5.html">Ejercicio 5: Manejo de Eventos</button>
+        <button class="ejercicio" data-url="Ejercicio6/Ejercicio6.html">Ejercicio 6: Gestión de Tareas</button>
+    </div>
+
+    <div id="visor-ejercicio" style="display:none; margin:2em auto; max-width:900px;">
+        <button id="cerrar-visor" style="float:right;">Cerrar</button>
+        <iframe id="iframe-ejercicio" src="" width="100%" height="500px" style="border:1px solid #ccc;"></iframe>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
